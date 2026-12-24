@@ -1,42 +1,60 @@
-# DKC3 Pacifica (SNES)
+# DKC3 Pacifica · SNES
 
-Hack de *Donkey Kong Country 3: Dixie Kong's Double Trouble!* (SNES) que traz para o jogo original o mundo **Pacifica**, exclusivo da versão de Game Boy Advance.
+**Beta pública 3.1** · [Página de lançamento](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.1) · [Walkthrough de 105% em português e inglês](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.1/DKC3-Pacifica-Walkthrough-Banana-Birds.html)
 
-Este repositório contém **apenas o patch**. Nenhuma ROM é distribuída aqui: você precisa da sua própria cópia do jogo.
+Este projeto de Jooj93 traz o mundo **Pacifica** do Game Boy Advance para *Donkey Kong Country 3* no Super Nintendo. Depois de vencer Mekanos, procure a entrada no lago a noroeste do mapa. Explore seis fases, enfrente Barbos em Pacifica e encontre Kroctopus em Razor Ridge.
 
-## O que tem na versão 1.0
+## Escolha uma edição
 
-- O mundo Pacifica no mapa, com acesso pelo lago do noroeste (depois de conseguir o Turbo Ski).
-- As seis fases do mundo: Dingy Drainpipe, Stormy Seas, Sunken Spruce, Cliffside Blast, Ripcurl Reef e Surf's Up.
-- O chefe Barbos em Pacifica e o Kroctopus no lugar dele em Razor Ridge, como no GBA.
-- Moedas bônus, moedas DK e contas dos irmãos ursos ajustadas para as fases novas.
+As duas edições têm as mesmas fases e correções. A diferença está na trilha de **Stormy Seas**.
 
-## Como aplicar
+| Download | Música em Stormy Seas | CRC32 do jogo após aplicar o patch |
+| --- | --- | --- |
+| [GBA Music · ZIP](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.1/DKC3-Pacifica-public-beta3.1-GBA-music.zip) | Adaptação da faixa do GBA | `A0450638` |
+| [SNES Music · ZIP](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.1/DKC3-Pacifica-public-beta3.1-SNES-music.zip) | Lakeside Limbo do SNES | `55DC8FC9` |
 
-1. Tenha a ROM original **Donkey Kong Country 3 (USA)**, **sem cabeçalho**, com exatamente **4.194.304 bytes** (4 MB).
-   - CRC32: `340F23E5`
-   - MD5: `b13d0bd9663f62fec88d0dcf7155dc59`
-   - SHA-1: `b8f782068f5745c787e96caf968260d51bfe872c`
-2. Aplique `DKC3-Pacifica-v1.0.ips` com um aplicador de IPS (Floating IPS, Lunar IPS ou similar).
-3. O resultado tem 6 MB.
-   MD5 da ROM com o patch: `b4032e8dbbf2c384868573f0a292e5f9`
+Cada ZIP inclui o patch BPS, o `README.txt` em inglês e o guia interativo. **Nenhuma ROM está incluída.**
 
-Se o CRC32 ou o MD5 da sua ROM original for diferente, o patch não vai funcionar direito.
+*English · Choose one ZIP above. Both editions include English installation instructions and an offline walkthrough in English and Brazilian Portuguese. Apply the BPS patch to a clean, unheadered USA 1.0 ROM.*
 
-### Se a sua ROM tiver cabeçalho
+## O que mudou na Beta 3.1
 
-Algumas cópias da ROM têm um cabeçalho extra de 512 bytes, que vem das copiadoras antigas. Dá para reconhecer pelo tamanho: **4.194.816 bytes** em vez de 4.194.304.
+- Se você vencer o Barão K. Rool com um só Kong, o parceiro volta e se junta ao grupo no Kastle KAOS.
+- A parte inferior do KAOS aparece inteira durante a reunião.
+- As fotos da Wrinkly, do Cranky e do Swanky recuperam os detalhes da imagem em sépia.
 
-Com esse cabeçalho, o patch é aplicado no lugar errado e o jogo sai estragado. Nem sempre o aplicador avisa.
+## Como jogar
 
-Antes de aplicar, tire os primeiros 512 bytes da ROM. Use uma ferramenta que remova o cabeçalho de ROMs de SNES ou um editor hexadecimal. Depois confira se o CRC32 ou o MD5 bate com os valores acima.
+1. Extraia o ZIP escolhido e faça uma cópia de segurança dos seus saves.
+2. Confira sua cópia original de *Donkey Kong Country 3 – Dixie Kong’s Double Trouble!* para SNES, edição **USA 1.0 (En, Fr), sem cabeçalho**. Os valores esperados estão na tabela abaixo.
+3. Abra o Floating IPS (Flips) ou outro aplicador de BPS. Escolha **Apply Patch**, selecione o arquivo `.bps` e, em seguida, a ROM original.
+4. Salve o resultado com um novo nome e abra o arquivo no emulador. O tamanho esperado é de 6.291.456 bytes. Confira o CRC32 da edição escolhida na tabela de downloads.
 
-## Onde foi testado
+| ROM original | Valor esperado |
+| --- | --- |
+| Tamanho | 4.194.304 bytes |
+| CRC32 | `448EEC19` |
+| MD5 | `120abf304f0c40fe059f6a192ed4f947` |
+| SHA-1 | `d737e90d91dba8620fd5c2985eb6ff2cda7f23f9` |
 
-Emulador Mesen 2. Ainda não há confirmação completa em console real.
+Se o arquivo tiver 4.194.816 bytes, use uma ferramenta de remoção de cabeçalho de SNES e confira o CRC32 novamente. **Mesmo se você já jogou a Beta 3, aplique a 3.1 à ROM original limpa.** A instalação usa um único patch.
 
-## Avisos
+## Walkthrough e lista de progresso
 
-- Projeto de fã, sem fins lucrativos, sem relação com a Nintendo ou a Rare.
-- *Donkey Kong Country* e seus personagens pertencem aos respectivos donos.
-- Feito sobre o [disassembly do DKC3](https://github.com/BlueImp78/DKC3-Disassembly).
+Abra o [walkthrough em HTML](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.1/DKC3-Pacifica-Walkthrough-Banana-Birds.html) no navegador depois de baixá-lo ou extraí-lo do ZIP. O guia funciona offline, contém spoilers e permite alternar entre PT-BR e inglês.
+
+O guia mostra as moedas DK, as salas de bônus, os chefes e os 17 Banana Birds. As metas são 103% no modo normal, 104% em HARDR e 105% em TUFST. Use o mesmo navegador e mantenha o arquivo no mesmo local para conservar as marcações da lista. Elas são independentes do save do jogo.
+
+## Testes e relatos
+
+O encerramento e as fotos foram conferidos no Mesen 2.2.1 e no Snes9x. A validação em console real ainda está pendente. Há um relato de partes do Kracka que persistem na tela após a explosão em Stormy Seas no SNES real.
+
+[Relate um problema](https://github.com/Junior93F/DKC3-Pacifica-/issues) com a edição usada, emulador e versão ou modelo de console, fase, Kongs presentes e passos para reproduzir. Uma imagem ou um vídeo ajuda.
+
+## Versão anterior
+
+O arquivo `DKC3-Pacifica-v1.0.ips` da raiz pertence à edição antiga e usa outra ROM base. As [instruções originais do IPS](https://github.com/Junior93F/DKC3-Pacifica-/blob/39d6aca2589a81c3d4714ef4866a6f7d271baff3/README.md) continuam disponíveis.
+
+## Créditos
+
+Projeto de fã, sem fins lucrativos e sem vínculo com a Nintendo ou a Rare. Donkey Kong Country e seus personagens pertencem aos respectivos titulares. O mapa de Pacifica foi adaptado da arte de izzyvicious, com caminhos e detalhes retrabalhados para o projeto. A base técnica é a [desmontagem de DKC3 por BlueImp78](https://github.com/BlueImp78/DKC3-Disassembly).
