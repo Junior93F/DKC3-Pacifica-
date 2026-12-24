@@ -51,10 +51,6 @@ O encerramento e as fotos foram conferidos no Mesen 2.2.1 e no Snes9x. A valida�
 
 [Relate um problema](https://github.com/Junior93F/DKC3-Pacifica-/issues) com a edição usada, emulador e versão ou modelo de console, fase, Kongs presentes e passos para reproduzir. Uma imagem ou um vídeo ajuda.
 
-## Versão anterior
-
-O arquivo `DKC3-Pacifica-v1.0.ips` da raiz pertence à edição antiga e usa outra ROM base. As [instruções originais do IPS](https://github.com/Junior93F/DKC3-Pacifica-/blob/39d6aca2589a81c3d4714ef4866a6f7d271baff3/README.md) continuam disponíveis.
-
 ## Créditos
 
 Projeto de fã, sem fins lucrativos e sem vínculo com a Nintendo ou a Rare. Donkey Kong Country e seus personagens pertencem aos respectivos titulares. O mapa de Pacifica foi adaptado da arte de izzyvicious, com caminhos e detalhes retrabalhados para o projeto. A base técnica é a [desmontagem de DKC3 por BlueImp78](https://github.com/BlueImp78/DKC3-Disassembly).
