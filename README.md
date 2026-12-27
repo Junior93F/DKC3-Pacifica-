@@ -1,6 +1,6 @@
 # DKC3 Pacifica · SNES
 
-**Beta pública 3.4** · [Página de lançamento](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.4) · [Walkthrough de 105% em português e inglês](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.4/DKC3-Pacifica-Walkthrough-Banana-Birds.html)
+**Beta pública 3.5** · [Página de lançamento](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.5) · [Walkthrough de 105% em português e inglês](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.5/DKC3-Pacifica-Walkthrough-Banana-Birds.html)
 
 Este projeto de Jooj93 traz o mundo **Pacifica** do Game Boy Advance para *Donkey Kong Country 3* no Super Nintendo. Depois de vencer Mekanos, procure a entrada no lago a noroeste do mapa. Explore seis fases, enfrente Barbos em Pacifica e encontre Kroctopus em Razor Ridge.
 
@@ -10,25 +10,43 @@ As duas edições têm as mesmas fases e correções. A diferença está na tril
 
 | Download | Música em Stormy Seas | CRC32 do jogo após aplicar o patch |
 | --- | --- | --- |
-| [GBA Music · ZIP](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.4/DKC3-Pacifica-public-beta3.4-GBA-music.zip) | Adaptação da faixa do GBA | `50438561` |
-| [SNES Music · ZIP](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.4/DKC3-Pacifica-public-beta3.4-SNES-music.zip) | Lakeside Limbo do SNES | `43E7D19C` |
+| [GBA Music · ZIP](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.5/DKC3-Pacifica-public-beta3.5-GBA-music.zip) | Adaptação da faixa do GBA | `59BDA7A5` |
+| [SNES Music · ZIP](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.5/DKC3-Pacifica-public-beta3.5-SNES-music.zip) | Lakeside Limbo do SNES | `6DB6B360` |
 
 Cada ZIP inclui o patch BPS, o `README.txt` em inglês e o guia interativo. **Nenhuma ROM está incluída.**
 
 *English · Choose one ZIP above. Both editions include English installation instructions and an offline walkthrough in English and Brazilian Portuguese. Apply the BPS patch to a clean, unheadered USA 1.0 ROM.*
 
-## Beta 3.4 · Bachelor de cara nova
+## Beta 3.5 · Pacifica mais perto do GBA
+
+### O que mudou nas fases
+
+- Em **Stormy Seas**, quatro Buzzes voam em círculos e outras passam mais baixo. Os Kocos parados agora são vermelhos. Quando a câmera sobe, as ondas e a espuma acompanham a linha d’água.
+- Em **Cliffside Blast**, o barril logo depois do checkpoint e as Buzzes ao lado dele ocupam as mesmas posições da versão de GBA. Na última corda, os dois pares de Buzzes agora se movem em sincronia e abrem espaço para subir.
+- Em **Dingy Drain-Pipe**, uma Buzz vermelha circula a letra G. Se você levar um golpe perto do fim da fase, a água já não escoa antes da hora. A faixa de espuma ficou mais fina.
+- Em **Surf’s Up**, quatro Buzzes vermelhas voam em círculos e outras passam mais baixo. A prancha só se prende aos trilhos de cima quando chega mais perto, o que facilita desviar dos inimigos. Ela também mantém o salto quando o parceiro volta de um barril DK.
+
+**Dica para Surf’s Up** — Segure **↓** e aperte **B** para soltar a prancha do trilho. O barril do primeiro bônus fica escondido até você tocá-lo. Procure a banana no vão.
+
+### Mapa e código COLOR
+
+- A ilha do urso no Lago Orangatanga agora se chama **Bachelor Pad** no jogo em inglês. A cabana ganhou um visual próprio. Atualizamos o nome e a imagem do local no walkthrough em português e inglês.
+- Com o código **COLOR**, Kiddy mantém a cor verde nas telas de apresentação dos bônus. A correção também vale para o segundo jogador no modo disputa.
+
+Obrigado a quem relatou os problemas com as ondas, o código COLOR e o nome da ilha!
+
+**Para continuar um jogo salvo na Wrinkly na 3.1, na 3.2, na 3.3 ou na 3.4**, faça uma cópia do save. Se o emulador identificar os saves pelo nome do jogo, dê à cópia o nome da nova ROM, mantendo a extensão do save. A compatibilidade com estados instantâneos do emulador não foi verificada.
+
+*English · Enemy patterns in four levels now match the GBA version more closely. This update also improves rail handling in Surf’s Up, fixes water effects, updates Bachelor Pad and corrects the COLOR code on bonus screens. [Read the full notes in English](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.5). In-game saves from 3.1, 3.2, 3.3 and 3.4 still work. Back up your save before switching.*
+
+A [Beta 3.4](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.4), a [Beta 3.3](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.3), a [Beta 3.2](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.2) e a [Beta 3.1](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.1) continuam disponíveis para download.
+
+## Versões anteriores
+
+### Já incluído na Beta 3.4
 
 - **Bachelor**, o urso da ilha do Lago Orangatanga, agora tem pelo marrom e óculos escuros, como na versão de Game Boy Advance. Os óculos acompanham os movimentos dele durante as conversas.
-- O **retrato de Bachelor no álbum dos créditos** também ganhou o novo visual. Obrigado a quem sugeriu a mudança!
-
-As mudanças da 3.4 são visuais. As trocas com Bachelor, a progressão e as músicas continuam como na 3.3.
-
-**Para continuar um jogo salvo na Wrinkly na 3.1, na 3.2 ou na 3.3**, faça uma cópia do save. Se o emulador identificar os saves pelo nome do jogo, dê à cópia o nome da nova ROM, mantendo a extensão do save. A compatibilidade com estados instantâneos do emulador não foi verificada.
-
-*English · Bachelor, the bear in Lake Orangatanga, now has brown fur and dark sunglasses, as in the GBA version. His picture in the photo album matches. In-game saves from 3.1, 3.2 and 3.3 still work. Back up your save before switching.*
-
-A [Beta 3.3](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.3), a [Beta 3.2](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.2) e a [Beta 3.1](https://github.com/Junior93F/DKC3-Pacifica-/releases/tag/beta-3.1) continuam disponíveis para download.
+- O **retrato de Bachelor no álbum dos créditos** também ganhou o novo visual.
 
 ### Já incluído na Beta 3.3
 
@@ -62,17 +80,17 @@ O walkthrough também ganhou uma nova imagem da arena de Barbos.
 | MD5 | `120abf304f0c40fe059f6a192ed4f947` |
 | SHA-1 | `d737e90d91dba8620fd5c2985eb6ff2cda7f23f9` |
 
-Se o arquivo tiver 4.194.816 bytes, use uma ferramenta de remoção de cabeçalho de SNES e confira o CRC32 novamente. **Mesmo se você já jogou a Beta 3.3, aplique a 3.4 à ROM original limpa.** A instalação usa um único patch.
+Se o arquivo tiver 4.194.816 bytes, use uma ferramenta de remoção de cabeçalho de SNES e confira o CRC32 novamente. **Mesmo se você já jogou a Beta 3.4, aplique a 3.5 à ROM original limpa.** A instalação usa um único patch.
 
 ## Walkthrough e lista de progresso
 
-Abra o [walkthrough em HTML](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.4/DKC3-Pacifica-Walkthrough-Banana-Birds.html) no navegador depois de baixá-lo ou extraí-lo do ZIP. O guia funciona offline, contém spoilers e permite alternar entre PT-BR e inglês.
+Abra o [walkthrough em HTML](https://github.com/Junior93F/DKC3-Pacifica-/releases/download/beta-3.5/DKC3-Pacifica-Walkthrough-Banana-Birds.html) no navegador depois de baixá-lo ou extraí-lo do ZIP. O guia funciona offline, contém spoilers e permite alternar entre PT-BR e inglês.
 
 O guia mostra as moedas DK, as salas de bônus, os chefes e os 17 Banana Birds. As metas são 103% no modo normal, 104% em HARDR e 105% em TUFST. Use o mesmo navegador e mantenha o arquivo no mesmo local para conservar as marcações da lista. Elas são independentes do save do jogo.
 
 ## Testes e relatos
 
-As mudanças da Beta 3.4 foram conferidas no Mesen 2. O encerramento e as fotos foram conferidos na Beta 3.1, no Mesen 2.2.1 e no Snes9x. A validação em console real ainda está pendente. Há um relato de partes do Kracka que persistem na tela após a explosão em Stormy Seas no SNES real.
+A Beta 3.5 foi testada no Mesen 2. Ainda falta testar em console real. Há um relato de partes do Kracka que persistem na tela após a explosão em Stormy Seas no SNES real.
 
 [Relate um problema](https://github.com/Junior93F/DKC3-Pacifica-/issues) com a edição usada, emulador e versão ou modelo de console, fase, Kongs presentes e passos para reproduzir. Uma imagem ou um vídeo ajuda.
 
